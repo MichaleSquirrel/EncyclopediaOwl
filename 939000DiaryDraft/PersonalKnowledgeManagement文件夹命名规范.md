@@ -179,6 +179,7 @@
 635668Kafka
 635669Kong
 635670OpenResty
+635671Prometheus
 636000JavaWebHuawei
 636001APIGateway
 636002MQS
