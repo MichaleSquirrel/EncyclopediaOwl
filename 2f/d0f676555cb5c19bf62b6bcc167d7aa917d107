@@ -1,0 +1,68 @@
+gtd/setup_tech_pkm.bat
+  s_e69d197622ceab::t_83f506eeb29b96 1-115
+gtd/setup_tech_pkm.sh
+  s_e69d197622ceab::t_4aa1c0e0194204 1-133
+939000DiaryDraft/PersonalKnowledgeManagement文件夹命名规范.md
+  h_408a61a788a466 182
+939000DiaryDraft/文献分类法评价与电子科研笔记管理指南.md
+  h_408a61a788a466 1-66
+gtd/00_Life_and_OKR_Dashboard.md
+  h_408a61a788a466 1-84
+gtd/E33pKJkT4v4WvPJWxChwvmBPKg.jsonld
+  h_408a61a788a466 1
+gtd/GuanHao-PKM_v3_Architecture_Whitepaper.md
+  h_408a61a788a466 1-145
+gtd/Java_Backend_Engineering_Taxonomy_SWEBOK_CNCF_CSAPP.md
+  h_408a61a788a466 1-146
+gtd/OpenAlex_4Domains_26Fields_Master_Taxonomy.md
+  h_408a61a788a466 1-80
+gtd/OpenAlex_CS_Field17_Topics_Guide.md
+  h_408a61a788a466 1-73
+gtd/PKM_Complete_Master_QA_Summary.md
+  h_408a61a788a466 1-195
+gtd/TPL_Life_Annual_Encyclopedia.md
+  h_408a61a788a466 1-65
+gtd/TPL_Life_CRM_Person.md
+  h_408a61a788a466 1-42
+gtd/TPL_Life_Finance_and_Price.md
+  h_408a61a788a466 1-36
+gtd/TPL_Life_Health_and_Sports.md
+  h_408a61a788a466 1-39
+gtd/fetch_all_openalex_topics.py
+  h_408a61a788a466 1-114
+gtd/init_guanhao_pkm.bat
+  h_408a61a788a466 1-114
+gtd/init_guanhao_pkm.sh
+  h_408a61a788a466 1-89
+"gtd/init_guanhao_pkm_v2 (1).sh"
+  h_408a61a788a466 1-214
+gtd/init_guanhao_pkm_v2.bat
+  h_408a61a788a466 1-243
+gtd/init_guanhao_pkm_v2.sh
+  h_408a61a788a466 1-214
+gtd/张三.md
+  h_408a61a788a466 1-16
+gtd/文献分类法评价与电子科研笔记管理指南.md
+  h_408a61a788a466 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.90.1",
+  "base_commit_sha": "2fd0f676555cb5c19bf62b6bcc167d7aa917d107",
+  "prompts": {},
+  "humans": {
+    "h_408a61a788a466": {
+      "author": "m30026548 <maoguansong@yw-partners.com>"
+    }
+  },
+  "sessions": {
+    "s_e69d197622ceab": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d739444ffffeoy9UstBo7t99me",
+        "model": "GLM-5.4-line2-maas"
+      },
+      "human_author": "m30026548 <maoguansong@yw-partners.com>"
+    }
+  }
+}
