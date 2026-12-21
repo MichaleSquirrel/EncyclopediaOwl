@@ -1,0 +1,19 @@
+People/Find-LargeFiles.ps1
+  s_8f35082b45468b::t_d59149345e4b75 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.90.1",
+  "base_commit_sha": "74b9b7af74b43ff1542ca6023feac79911d9139e",
+  "prompts": {},
+  "sessions": {
+    "s_8f35082b45468b": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d672c5652ffevGao6xGnMZBcmm",
+        "model": "GLM-5.4-line2-maas"
+      },
+      "human_author": "m30026548 <maoguansong@yw-partners.com>"
+    }
+  }
+}
