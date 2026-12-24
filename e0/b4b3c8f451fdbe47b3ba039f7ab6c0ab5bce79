@@ -1,0 +1,14 @@
+template/WorkStreamTemplate.md
+  h_408a61a788a466 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.90.1",
+  "base_commit_sha": "e0b4b3c8f451fdbe47b3ba039f7ab6c0ab5bce79",
+  "prompts": {},
+  "humans": {
+    "h_408a61a788a466": {
+      "author": "m30026548 <maoguansong@yw-partners.com>"
+    }
+  }
+}
